@@ -1,6 +1,13 @@
 # Raw captures
 
-The A2–A4 raw files are too big for git so they live in captures.zip. Unzip it at the top of the repo and it puts each folder back where the notebooks expect it:
+The A2–A4 raw files are too big for git (65 DNGs, about 690 MB), so they are attached to the repository's [`captures-v1` Release](https://github.com/anfepel/ee513/releases/tag/captures-v1) as `captures.zip`. From the top of the repo:
+
+```bash
+curl -LO https://github.com/anfepel/ee513/releases/download/captures-v1/captures.zip
+unzip captures.zip
+```
+
+That puts each folder back where the notebooks and `Project1/config.json` expect it:
 
 | Folder | Files | What | Captured |
 |---|---|---|---|
@@ -11,4 +18,4 @@ The A2–A4 raw files are too big for git so they live in captures.zip. Unzip it
 | `A4/color_chart_imgs` | 12 | three ColorChecker Minis under three lights, plus a white sheet per light, ISO 400 | Oct 22 |
 
 
-A1 has the right images in its folder
+A1's raw files are small and are in git, in `A1/`.

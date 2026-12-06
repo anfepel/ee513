@@ -12,12 +12,16 @@ Everything here is measured on an iPhone 17 Pro Max, main camera at 1×, from ra
 | [`A4/`](A4) | Exercise 4: white balance, colour matrix, ΔE | Oct 28 | mean ΔE<sub>00</sub> 11.7 -> 2.45 |
 | [`Project1/`](Project1) | Project 1: the full camera characterization | Nov 2 | see [Project1/README.md](Project1/README.md) |
 
+Exercises 5–7 and Project 2 (an image signal processor from raw) are in [anfepel/ee513-project2](https://github.com/anfepel/ee513-project2). Project 3 (OCT denoising) is in its own repository.
+
 The exercise notebooks were written on the dates above, but I only moved them into this repo for the project submission.
 The commit messages give each exercise's actual dates.
 
 ## Setup
 
 ```bash
-uv sync          # provided by EE513 instructor
+uv sync          # course environment for the exercise notebooks (pyproject.toml and uv.lock from the instructor)
 ```
+
+Project 1 has its own environment and one command that regenerates its results; see [Project1/README.md](Project1/README.md#reproduce). The raw captures are in the `captures-v1` Release ([Project1/data/README.md](Project1/data/README.md)).
 

@@ -35,15 +35,19 @@ captures*.zip
 .vscode/
 
 
-Project1/camchar/
-Project1/tests/
-Project1/pyproject.toml
-Project1/uv.lock
-Project1/config.json
-Project1/results.template.json
 
 
 A2/outputs/
 A3/outputs/
 A4/outputs/*
 !A4/outputs/results_color.json
+A5/outputs/
+A6/outputs/
+A7/outputs/
+Project2/cache/
+Project2/weights/
+
+# Project 2 (with A5 to A7) and Project 3 are separate repositories
+ee513-project2/
+ee513-project3/
+Project1/_check/

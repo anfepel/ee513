@@ -1,0 +1,16 @@
+[project]
+name = "camchar"
+version = "1.0.0"
+description = "Camera characterization for EE 513 Project 1: geometry, MTF, noise, dynamic range, colour"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8", "opencv-contrib-python>=4.9",
+  "rawpy>=0.21", "tifffile>=2024.1", "colour-science>=0.4.4",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

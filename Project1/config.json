@@ -1,0 +1,17 @@
+{
+  "calibration_dir": "../A2/calib_target_img",
+  "board_inner": [
+    9,
+    6
+  ],
+  "square_mm": 20.0,
+  "square_mm_uncertainty": 0.5,
+  "edge_dir": "../A2/slanted_edge_taget_img",
+  "flat_dir": "../A3/flat_field_pairs",
+  "dark_dir": "../A3/dark_field",
+  "color_dir": "../A4/color_chart_imgs",
+  "color_round": 1,
+  "lambda_um": 0.55,
+  "cache_dir": "cache",
+  "out_dir": "results"
+}
